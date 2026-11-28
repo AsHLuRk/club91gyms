@@ -15,5 +15,11 @@
 .story-credit a { display: inline-block; padding: 8px 0; text-decoration: underline; }
 @media (prefers-reduced-motion:no-preference) { .story-entry { animation: story-in .35s ease-out; } }
 @keyframes story-in { from { opacity: .3; transform: translateX(8px); } }
-@media (max-width:760px) { .transformation-layout { grid-template-columns: 1fr; } .story-choices { grid-template-columns: 1fr 1fr; } }
 #enquiry-form { scroll-margin-top: 14px; }
+
+.story-credit p { margin-top: 6px; color: #d6cdd0; font-size: 14px; }
+@media (max-width:760px) {
+  .transformation-layout { grid-template-columns: minmax(0, 1fr); }
+  .story-choices { display: flex; overflow-x: auto; gap: 4px; padding-bottom: 6px; scroll-snap-type: x proximity; }
+  .story-choices button { flex: none; gap: 10px; scroll-snap-align: start; }
+}
