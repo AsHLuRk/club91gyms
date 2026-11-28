@@ -38,5 +38,5 @@ test('each club has the correct manager, map, phone and WhatsApp handoff', async
   }
   const coaching = page.locator('#personal-training');
   await coaching.getByRole('button', {name:'Online'}).click();
-  expect(new URL((await coaching.getByRole('link').getAttribute('href'))!).pathname).toBe('/917035000071');
+  expect(new URL((await coaching.getByRole('link', { name: /Ask about online coaching/i }).getAttribute('href'))!).pathname).toBe('/917035000071');
 });

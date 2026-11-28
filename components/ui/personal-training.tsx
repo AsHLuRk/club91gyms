@@ -45,6 +45,7 @@ export default function PersonalTraining() {
             <div><dt>Online transformations</dt><dd>300<span>+</span></dd></div>
             <div><dt>In-person transformations</dt><dd>4,000<span>+</span></dd></div>
           </dl>
+          <a className="text-link" href="#transformations">See before &amp; after photos <ArrowUpRight size={16}/></a>
           <div className="pt-switch" role="group" aria-label="Choose a coaching format">
             {choices.map(choice => {
               const Icon = formats[choice].icon;
