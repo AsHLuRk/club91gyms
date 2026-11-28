@@ -14,7 +14,7 @@ test('the hero leads to Gagan’s coaching formats and the enquiry matches the s
     await choice.press('Enter');
     await expect(choice).toHaveAttribute('aria-pressed', 'true');
     await expect(section.getByRole('heading', { name: heading })).toBeVisible();
-    const href = await section.getByRole('link').getAttribute('href');
+    const href = await section.getByRole('link', { name: /Ask about.*coaching/i }).getAttribute('href');
     expect(new URL(href!).searchParams.get('text')).toContain(message);
   }
 });
