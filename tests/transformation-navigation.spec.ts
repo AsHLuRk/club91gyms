@@ -17,7 +17,7 @@ for (const width of [390, 1440]) {
     expect((await heading.boundingBox())!.y).toBeGreaterThanOrEqual(header!.y + header!.height);
     await page.getByRole('link', { name: 'See before & after photos' }).click();
     await expect(page).toHaveURL(/#transformations$/);
-    for (const label of ['Gagan’s story', 'Independent story']) {
+    for (const label of ['Gagan’s story', 'Front-view progress', 'The 17 kg story', 'Side-view progress', 'Independent story']) {
       await page.getByRole('button', {name: label}).click();
       await page.locator('#transformations img').evaluateAll(images => Promise.all(images.map(img => (img as HTMLImageElement).decode())));
       await expect(page.locator('#transformations figcaption')).toHaveText(['before', 'after']);
