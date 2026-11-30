@@ -20,7 +20,7 @@ To verify packaging locally, run `npm run build` followed by `npx wrangler deplo
 - Gagan handles branches 1, 2 and 4 and online coaching at +91 70350 00071. Gurinder Singh manages branch 3 at +91 70878 78759. Branch contact links and WhatsApp enquiries use the directory in `lib/branches.ts`.
 - Enquiry and newsletter forms prepare explicit WhatsApp handoffs. No payment, website database, analytics or lead-delivery backend is configured.
 - Images remain locally optimized WebP brand concepts and editorial inspiration, not actual facility photographs. See `ASSETS.md`.
-- The preview remains `noindex`. Confirm business details, policies and canonical domain before public launch.
+- The canonical site is `https://club91gyms.in/`. Workers Builds on `main` and Vercel production builds allow indexing. Local and preview builds use `noindex`. The legacy Vercel hostname permanently redirects to the canonical site.
 
 ## QA
 
