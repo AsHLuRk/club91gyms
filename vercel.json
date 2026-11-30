@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "club91gyms-kflw.vercel.app" }],
+      "destination": "https://club91gyms.in/:path*",
+      "permanent": true
+    }
+  ]
+}
